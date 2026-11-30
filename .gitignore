@@ -1,0 +1,13 @@
+# Material local y credenciales
+_local/
+.env
+.env.*
+*.pem
+*.key
+
+# Archivos del sistema y herramientas
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/
