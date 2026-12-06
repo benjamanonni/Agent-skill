@@ -1,5 +1,7 @@
 # Agent-skill
 
+> **English overview:** A versioned library of reusable agent skills for software engineering and digital design. Includes a creative-design skill, supporting references, licensing, and documented evaluation scenarios. Behavioral evaluation is pending; no measured quality or productivity gains are claimed.
+
 Biblioteca personal de Agent Skills para ingeniería de software y diseño digital.
 GitHub es la fuente principal. Las skills son autocontenidas y no dependen de una computadora concreta.
 
