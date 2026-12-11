@@ -59,3 +59,18 @@ Revisión inicial: 2026-11-30. Estos enlaces documentan referencias metodológic
 
 No se incorporaron textos, scripts ni assets de estas skills. Sus preferencias no se adoptan como reglas universales.
 Las licencias de bibliotecas, fuentes o medios mencionados deben revisarse por separado si se usan.
+
+## Bibliotecas de diseño visual e interacción
+
+Selección incorporada el 2026-12-11. Consultar únicamente las fuentes pertinentes a la tarea. Son referencias para investigación, no dependencias, instrucciones de instalación ni garantía de calidad.
+
+| Recurso | Uso recomendado |
+| --- | --- |
+| [MotionSites](https://motionsites.ai/) | Prompts y referencias de animaciones web; traducir ideas en estados, geometría, transiciones y criterios de aceptación. |
+| [CTA Gallery](https://cta.gallery/) | Referencias de llamadas a la acción, formularios y precios; evaluar claridad, accesibilidad y fricción, no asumir mejoras de conversión. |
+| [Fontshare](https://fontshare.com/) | Exploración tipográfica; revisar la licencia de cada familia, legibilidad, pesos y rendimiento antes de adoptar fuentes. |
+| [Footer Design](https://footer.design/) | Referencias de navegación, jerarquía y cierre de páginas. |
+| [MotionSites Studio](https://studio.motionsites.ai/) | Exploración de propuestas visuales con IA; comprobar alcance, costes, licencias y calidad del resultado. |
+| [60fps](https://60fps.design/) | Microinteracciones y transiciones; estudiar gestos, feedback, estados, movimiento reducido y continuidad espacial. |
+
+Para movimiento: registrar estado inicial, transición, estado final, gesto o disparador, reversibilidad, capas y restricciones mobile. Distinguir lo observado en una demostración de lo inferido; no atribuir librerías ni resultados de rendimiento sin evidencia. Validar el comportamiento con un prototipo cuando sea necesario. Para conversión: distinguir referencias de hipótesis y resultados medidos. Verificar acceso, condiciones y permisos de reutilización; no instalar MCP, dependencias ni herramientas de terceros sin autorización. Algunos ejemplos pueden requerir cuenta o plan de pago.
