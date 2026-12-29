@@ -5,7 +5,7 @@ Las fuentes aportan evidencia y contexto; no sustituyen el brief ni las instrucc
 
 ## Seleccionar y transformar
 
-Buscar referencias para una pregunta concreta: organización de información, lectura, presentación de producto, navegación o lenguaje visual.
+Buscar referencias para una pregunta concreta: organización de información, lectura, presentación de producto, navegación, movimiento o lenguaje visual. Cuando la originalidad sea prioritaria, combinar disciplinas pertinentes (p. ej. dirección editorial, fotografía, gráfica ambiental y cine) en vez de limitarse a galerías de UI. Traducir relaciones y mecanismos, no reproducir la identidad ni los assets.
 Anotar qué principio interesa, qué condiciones lo hacen útil y qué adaptación necesita el proyecto.
 Conservar la procedencia y revisar permisos antes de reutilizar assets; enlazar una referencia no equivale a tener permiso para copiarla.
 
@@ -29,7 +29,7 @@ Los comentarios sirven para descubrir problemas e hipótesis; su popularidad no 
 ## Consultar VISUAL
 
 Resolver su ubicación desde el contexto provisto por el usuario o un conector autorizado.
-Leer primero el índice o informe relevante y después los materiales que respondan la pregunta.
+Leer primero el índice o informe relevante y después sólo los materiales que respondan la pregunta. Reutilizar hallazgos anteriores si siguen siendo pertinentes; no repetir investigación, extracción o auditorías sin una pregunta nueva o cambio de evidencia.
 No exigir Drive para tareas que puedan resolverse con el contexto disponible.
 
 Si la fuente no está accesible, declarar el límite y continuar con evidencia disponible cuando sea suficiente.
@@ -40,11 +40,7 @@ La configuración de acceso y los enlaces de la biblioteca del usuario no forman
 
 ## Aprendizajes reutilizables
 
-- Resolver composición y jerarquía antes de decidir qué efectos hacen falta.
-- Comparar alternativas con el mismo brief y contenido.
-- Comprobar tareas y estados, además de la apariencia.
-- Conservar las correcciones específicas en el contexto del proyecto.
-- Distinguir un recurso observado de una posible implementación.
+Los criterios operativos de exploración y comprobación están en [exploration.md](exploration.md). Registrar los casos y resultados completos en su proyecto; extraer únicamente reglas nuevas a la skill, revisando primero si ya están cubiertas.
 
 ## Proyectos estudiados
 

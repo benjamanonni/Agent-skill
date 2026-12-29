@@ -1,6 +1,6 @@
 interface:
   display_name: "Creative Design"
-  short_description: "Dirección artística, composición y UX/UI"
+  short_description: "Dirección artística, UX/UI y experiencias visuales"
   default_prompt: "Usá $creative-design para definir una dirección visual adecuada al proyecto y justificar sus decisiones."
 
 policy:

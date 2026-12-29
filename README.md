@@ -9,7 +9,7 @@ GitHub es la fuente principal. Las skills son autocontenidas y no dependen de un
 
 | Skill | Versión | Uso |
 | --- | --- | --- |
-| [creative-design](skills/creative-design/SKILL.md) | 0.1.0 | Dirección artística, composición, tipografía, UX/UI y exploración con referencias |
+| [creative-design](skills/creative-design/SKILL.md) | 0.2.0 (main) | Dirección artística, UX/UI, campañas temporales y exploración con referencias |
 
 ## Obtener una versión
 
@@ -21,7 +21,7 @@ cd Agent-skill
 git switch --detach v0.1.0
 ```
 
-El tag identifica una versión reproducible; trabajar directamente desde `main` puede incorporar cambios todavía no publicados.
+El tag identifica una versión reproducible. El ejemplo instala la versión etiquetada 0.1.0; para evaluar la revisión 0.2.0 de `main`, usar su commit exacto hasta que se publique un nuevo tag.
 
 ## Instalar e invocar
 
@@ -50,7 +50,7 @@ No hay sincronización automática con `main` ni actualización de otras skills 
 
 ## Contexto y conocimiento
 
-Las reglas reutilizables viven aquí. Identidad, contenido, tokens, stack y decisiones aprobadas pertenecen al proyecto receptor, en su documentación existente.
+Las reglas reutilizables viven aquí. Identidad, contenido, tokens, stack y decisiones aprobadas pertenecen al proyecto receptor, en su documentación existente. Mantener AGENTS.md como índice de instrucciones y alcance del proyecto, sin copiar el cuerpo completo de una skill; cargar únicamente referencias relevantes.
 
 VISUAL es una fuente externa opcional: el usuario proporciona su ubicación o un conector autorizado.
 Esta biblioteca pública incluye criterios propios y referencias públicas, no sus videos, informes completos, enlaces de acceso ni información de clientes.

@@ -1,16 +1,16 @@
 ---
 name: creative-design
-description: "Definir dirección artística y diseñar UX/UI mediante composición, tipografía, jerarquía visual, referencias y exploración de alternativas. Usar al crear o replantear una interfaz, definir su lenguaje visual o mejorar una composición genérica; no para tareas de código sin decisiones de diseño."
+description: "Definir dirección artística, composición, tipografía, UX/UI y experiencias visuales en movimiento. Usar al crear o replantear interfaces, campañas digitales, cartelería o prototipos creativos, o al mejorar un diseño genérico; no para tareas de código sin decisiones de diseño."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Creative Design
 
 ## Contexto del proyecto
 
-Identificar la tarea del usuario, audiencia, contenido disponible, identidad existente y restricciones relevantes. Usar primero la documentación y los componentes del proyecto; preguntar sólo por faltantes que cambien una decisión importante.
+Identificar la tarea del usuario, audiencia, soporte final, contexto de uso, contenido disponible, identidad existente y restricciones relevantes. Usar primero la documentación y los componentes del proyecto; preguntar sólo por faltantes que cambien una decisión importante.
 
 Distinguir entre refinar una interfaz y reemplazar su dirección visual. En un refinamiento, preservar las decisiones aprobadas y el alcance.
 
@@ -24,13 +24,13 @@ Definir funciones tipográficas para lectura, títulos, datos y acciones. Evalua
 
 Usar contenido representativo para decidir proporciones y jerarquía. Distinguir contenido de muestra de datos reales y no inventar afirmaciones comerciales para completar una composición.
 
-Diseñar estados y agrupaciones en función del recorrido del usuario. No cambiar navegación o comportamiento sólo para acomodar una imagen de referencia.
+Diseñar para el medio final, no para una maqueta de escritorio: distinguir UI interactiva, comunicación a distancia y experiencias temporales. Diseñar estados y agrupaciones en función del recorrido del usuario. No cambiar navegación o comportamiento sólo para acomodar una imagen de referencia.
 
 ## Exploración
 
 Cuando la dirección esté abierta, consultar [exploration.md](references/exploration.md).
 
-Comparar alternativas por estructura, densidad, tratamiento tipográfico o relación entre contenido e imagen. Cambiar sólo colores no constituye una dirección diferente.
+En exploración abierta, buscar propuestas genuinamente distintas, incluso ambiciosas; no elegir de antemano la más fácil de implementar. Separar imaginación de viabilidad comprobada y dejar que el responsable elija la dirección. Comparar cambios de estructura, ritmo, tratamiento tipográfico o relación entre contenido e imagen; no sólo acabados.
 
 No forzar exploraciones múltiples para un ajuste pequeño o una dirección ya aprobada.
 
@@ -54,4 +54,4 @@ Entregar la dirección elegida y sus razones, con el detalle necesario para cont
 
 Si se solicita un prototipo, comprobar el resultado renderizado y los estados relevantes con las herramientas disponibles. Diferenciar lo verificado de lo pendiente.
 
-No afirmar que una revisión visual demuestra funcionamiento, accesibilidad completa o rendimiento. La implementación detallada de motion, una auditoría exhaustiva o un flujo de Figma son trabajos separados cuando el pedido los requiera.
+No afirmar que una revisión visual demuestra funcionamiento, accesibilidad completa o rendimiento. Para experiencias temporales o cartelería, aplicar los criterios de tiempo y soporte de [exploration.md](references/exploration.md). Mantener una versión aprobada recuperable y distinguir concepto, laboratorio, integración y entorno final. La implementación detallada de motion, una auditoría exhaustiva o un flujo de Figma son trabajos separados cuando el pedido los requiera.
