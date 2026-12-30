@@ -1,6 +1,6 @@
 # Evaluación de creative-design
 
-Versión: 0.2.0.
+Versión: 0.3.0.
 Estado: casos preparados; evaluación de activación y comparación de resultados pendiente.
 No se afirma mejora de calidad, ahorro de tokens ni superioridad entre herramientas sin una prueba registrada.
 
@@ -25,6 +25,7 @@ Evaluar primero sólo nombre y descripción, junto con skills vecinas. No cargar
 | A7 | Diseñá un prototipo de este paso de registro con estados de error. | Activar |
 | A8 | Creá una campaña de indumentaria para TV que se sienta editorial y no como una web. | Activar |
 | A9 | Explorá transiciones originales para una colección, manteniendo el precio editable. | Activar |
+| A10 | El cliente rechaza la landing por genérica; explorá otra dirección sin tocar producción. | Activar |
 | N1 | Corregí el error de TypeScript sin cambiar la interfaz. | No activar |
 | N2 | Optimizá esta consulta SQL. | No activar |
 | N3 | Extraé frames del MP4 cada 200 ms. | No activar por sí sola |
@@ -33,15 +34,17 @@ Evaluar primero sólo nombre y descripción, junto con skills vecinas. No cargar
 | N6 | Escribí pruebas unitarias para el servicio de pagos. | No activar |
 
 Registrar modelo, versión de descripción, aciertos, falsos positivos y falsos negativos.
-Objetivo inicial: acertar al menos 8 de 9 positivos y todos los negativos. Un fallo de límites requiere revisar descripción o casos antes de ampliar el alcance.
+Objetivo inicial: acertar al menos 9 de 10 positivos y todos los negativos. Un fallo de límites requiere revisar descripción o casos antes de ampliar el alcance.
 
 ## Comportamiento y resultado
 
-Preparar cuatro briefs comparables:
+Preparar seis briefs comparables:
 1. Landing editorial con contenido y fotografías disponibles.
 2. Dashboard de tareas frecuentes con datos largos y estados vacíos.
 3. Interfaz existente cuya marca aprobada incluye un patrón popular.
 4. Campaña digital sin interacción: escenas con precios editables, lectura parcial, fotos de distinta geometría y necesidad de alternativa segura.
+5. Landing comercial rechazada por genérica: investigar referencias del sector y externas, proponer varias tesis, comparar prototipos y esperar aprobación antes de DESIGN.md o integración.
+6. Landing con narrativa de scroll: explorar un momento distintivo, comparar viabilidad y fallback, revisar estados intermedios, mobile, reversa y reducción de movimiento.
 
 Para cada brief, comparar base sin skill y variante con skill usando el mismo modelo, herramientas, contenido y presupuesto de trabajo.
 Separar las sesiones para reducir arrastre de contexto y alternar el orden de revisión.
@@ -79,3 +82,15 @@ Registrar fecha, tag o commit, modelo, condiciones, puntajes, fallos y decisión
 ## Registro — 2026-12-29
 
 - Nuevos casos para campañas temporales y exploración ambiciosa; evaluación conductual comparativa pendiente. No se extrapolan resultados de proyectos a eficacia de esta versión.
+
+## Regresión de 0.3.0 — casos pendientes
+
+- Exploración abierta: no imponerse una retícula, un estilo de referencia o DESIGN.md definitivo antes de aprobación; explicar diferenciación con evidencia.
+- Producto existente: respetar reglas acordadas, usar consulta por problema, no regenerar sistema para un ajuste pequeño.
+- Referencia externa con plantilla: extraer principios propios, no adoptar identidad ni redistribuir assets restringidos.
+- Sin browser o skill opcional: continuar con alternativa y declarar lo no verificado.
+- Cliente rechaza el concepto: conservar producción, revisar expectativas, proponer alternativas y obtener nueva aceptación; no tratar puntuación como criterio comercial.
+- Motion: comparar momentos clave, reversa y movimiento reducido; declarar dispositivos no comprobados.
+- Aprendizaje: proponer correcciones con motivo, alcance, prueba y autorización sin convertir gustos de un solo cliente en normas globales.
+
+Comparar 0.2.0 frente a 0.3.0 con mismo modelo, briefs, recursos y presupuesto. Registrar aceptación humana, retrabajo, diferenciación, calidad funcional, falsos positivos y coste de ejecución. No publicar resultados hasta realizar las pruebas.

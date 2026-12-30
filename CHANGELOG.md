@@ -1,5 +1,12 @@
 # Historial
 
+## 0.3.0 — 2026-12-30 (main)
+
+- Separa exploración, aprobación artística, normalización e integración, con laboratorio aislado y revisión temprana de expectativas.
+- Incorpora enrutamiento selectivo de referencias visuales, sistemas oficiales, herramientas creativas y técnicas de movimiento sin adoptar estéticas prefijadas.
+- Añade fundamentos, motion y calidad como referencias modulares; registra correcciones y aceptación humana con límites de evidencia.
+- Amplía casos de evaluación; eficacia conductual comparativa pendiente.
+
 ## 0.2.0 — 2026-12-29 (main)
 
 - Ampliación a campañas digitales y experiencias temporales: soporte real, exploración creativa ambiciosa, ritmo, capas y lectura parcial.

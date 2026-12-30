@@ -9,7 +9,7 @@ GitHub es la fuente principal. Las skills son autocontenidas y no dependen de un
 
 | Skill | Versión | Uso |
 | --- | --- | --- |
-| [creative-design](skills/creative-design/SKILL.md) | 0.2.0 (main) | Dirección artística, UX/UI, campañas temporales y exploración con referencias |
+| [creative-design](skills/creative-design/SKILL.md) | 0.3.0 (main) | Dirección artística, investigación, laboratorios, motion y validación |
 
 ## Obtener una versión
 
@@ -21,7 +21,7 @@ cd Agent-skill
 git switch --detach v0.1.0
 ```
 
-El tag identifica una versión reproducible. El ejemplo instala la versión etiquetada 0.1.0; para evaluar la revisión 0.2.0 de `main`, usar su commit exacto hasta que se publique un nuevo tag.
+El tag identifica una versión reproducible. El ejemplo instala la versión etiquetada 0.1.0; para evaluar la revisión 0.3.0 de `main`, usar su commit exacto hasta que se publique un nuevo tag.
 
 ## Instalar e invocar
 

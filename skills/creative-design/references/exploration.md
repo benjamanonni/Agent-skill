@@ -7,6 +7,8 @@ Usar esta referencia cuando todavía haya una decisión visual abierta. Para un 
 Resumir la tarea del usuario y qué debe ayudar a comprender o hacer la pantalla.
 Separar restricciones aprobadas de decisiones abiertas. La ausencia de un documento de marca no demuestra que una interfaz existente carezca de identidad.
 
+Definir una tesis que sólo tenga sentido para este contenido y propósito. Para páginas narrativas, decidir qué momento, relación o transformación merece recordarse; no exigir que sea animado. Para herramientas de uso frecuente, priorizar tarea y claridad.
+
 Elegir una superficie representativa: una sección con contenido y acción principal, una ficha de producto o un paso del flujo. Su alcance debe permitir evaluar la dirección sin rehacer todo el proyecto.
 
 ## Construir alternativas comparables
@@ -23,10 +25,17 @@ Elegir ejes que cambien la respuesta al brief, por ejemplo:
 
 No son estilos predeterminados ni pares que deban producirse en cada tarea.
 Mantener comparables el contenido, las funciones y las restricciones.
-La cantidad de alternativas depende de la decisión; evitar variaciones que sólo cambien decoración. En un laboratorio creativo, contrastar al menos una dirección inesperada con la referencia estable cuando el brief lo permita. No usar limitaciones supuestas del motor para eliminar una idea antes de visualizarla; etiquetar lo experimental y no prometer implementación sin comprobarla.
+La cantidad de alternativas depende de la decisión; evitar variaciones que sólo cambien decoración. Nombrar cada dirección por su tesis y eje diferenciador. En rediseños amplios, evaluar normalmente tres caminos (incluido uno inesperado), no tres variantes cromáticas; reducir o ampliar según el valor y el pedido. En un laboratorio creativo, contrastar al menos una dirección inesperada con la referencia estable cuando el brief lo permita. No usar limitaciones supuestas del motor para eliminar una idea antes de visualizarla; etiquetar lo experimental y no prometer implementación sin comprobarla.
 
 Explicar cada alternativa mediante su jerarquía, recorrido de lectura y costo o limitación.
 Una dirección no debe ganar porque las demás omitan contenido o funcionen peor.
+
+## Laboratorio y aprobación
+- Separar los prototipos de producción mediante páginas, rutas o archivos aislados, sin importaciones desde la versión estable. Mantener una referencia recuperable; no tocar datos, infraestructura ni despliegue.
+- Comparar a tamaño real, mediante selector visual o páginas navegables cuando aporten valor. Cada opción tiene contenido equivalente, acciones representativas y composición desktop/móvil; no usar miniaturas como única evidencia.
+- Explicar por qué una dirección se distingue, qué pregunta resuelve y sus costes o incertidumbres. No votar por una opción simplemente porque es fácil; una composición convencional también puede ser correcta si el brief lo exige.
+- Obtener aprobación de dirección antes de documentar reglas definitivas o integrar. Si hay cliente, mostrar un recorrido integral temprano, no sólo secciones aisladas. Registrar aceptación, rechazo y motivos; una puntuación interna no sustituye esa validación.
+- Si la dirección queda abierta, entregar opciones y detener integración. Si el pedido autoriza sólo una mejora localizada, no exigir un laboratorio ni aprobación adicional innecesaria.
 
 ## Diseñar para el soporte y el tiempo
 
